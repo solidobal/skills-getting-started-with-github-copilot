@@ -89,8 +89,7 @@ section h3 {
 }
 
 .participant-list {
-  padding-left: 20px;
-  list-style: disc;
+  list-style: none;
 }
 
 .participant-list li {
@@ -98,15 +97,45 @@ section h3 {
   overflow-wrap: anywhere;
 }
 
-.participant-list li::marker {
-  color: #3949ab;
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.participant-email {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.remove-participant-button {
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background-color: transparent;
+  color: #b42318;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.remove-participant-button:hover {
+  border-color: #ffcdd2;
+  background-color: #ffebee;
+  color: #b71c1c;
+}
+
+.remove-participant-button:focus-visible {
+  outline: 3px solid #7986cb;
+  outline-offset: 2px;
 }
 
 .participant-list .empty-participant-list {
-  padding-left: 0;
   color: #666;
   font-style: italic;
-  list-style: none;
 }
 
 .form-group {
